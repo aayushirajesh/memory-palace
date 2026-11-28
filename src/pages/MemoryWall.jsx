@@ -157,8 +157,8 @@ export default function MemoryWall() {
 
     // Define columns relative coordinates (Left column, Center column, Right column)
     const trackXPositions = isSmallScreen 
-      ? [3, 38, 73]  // Mobile percentages
-      : [15, 43, 70]; // Desktop percentages
+      ? [22, 50, 78]  // Mobile percentages
+      : [25, 50, 75]; // Desktop percentages
 
     // Custom boundaries for floating/scrolling to prevent edge issues
     const minY = -75;
@@ -275,7 +275,7 @@ export default function MemoryWall() {
           transition={{ duration: 1.5, delay: 0.4 }}
           className="font-serif text-[10px] md:text-xs text-stone-300 mt-1.5 max-w-sm italic tracking-wide px-4"
         >
-          Your personal gates of remembrance, revolving in an endless loop. Select an arch to revive your memory.
+          Select a door to revive your memory.
         </motion.p>
         <motion.p
           initial={{ opacity: 0 }}
