@@ -195,10 +195,10 @@ export default function MemoryWall() {
         const y_percent = minY + (rawY / cyRange) * viewportRange;
 
         // Calculate proximity to viewport center to drive focus and opacity
-        const distFromCenter = Math.abs(y_percent - 50);
+        const distFromCenter = Math.abs(y_percent);
         
         // At center factor=1.0. At margins (distance = 95), factor smoothly transitions to 0.0
-        const factor = Math.max(0, 1 - distFromCenter / 95);
+        const factor = Math.max(0, 1 - distFromCenter / 75);
 
         // Derive structural attributes based on focus factor - scaled up and less blurred to be more visible
         const scale = isSmallScreen ? (0.45 + 0.25 * factor) : (0.65 + 0.35 * factor);

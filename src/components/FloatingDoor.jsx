@@ -15,7 +15,7 @@ export const FloatingDoor = ({ memory, onClick, x, y, scale, opacity, zIndex, bl
       className="absolute flex flex-col items-center justify-center"
       style={{
         left: `${x}%`,
-        top: `${y}%`,
+        top: `calc(${y}% + 46px)`,
         transform: 'translate(-50%, -50%)',
         zIndex: finalZIndex,
       }}
@@ -25,6 +25,8 @@ export const FloatingDoor = ({ memory, onClick, x, y, scale, opacity, zIndex, bl
         className="flex flex-col items-center justify-center cursor-pointer select-none"
         animate={{
           scale: displayScale,
+        }}
+        style={{
           opacity: displayOpacity,
           filter: `blur(${displayBlur}px)`,
         }}
